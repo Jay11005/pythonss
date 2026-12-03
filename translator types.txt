@@ -1,0 +1,36 @@
+translator types
+
+interpreter --- PHP, javascript , python
+compiler    --- c , c++ ,java , C#.net
+
+compiler source code
+code >    compiler    >     intermediate file > execution
+       scan the code        if no error 
+       top to bottom
+       lists all the 
+	error
+
+
+interpreter code
+code is translated line by line  
+===========================================================================================================
+features of python 
+1. easy to use
+2. open source
+3. interpreted 
+4. general purpose, multi paradigm  
+5. supported by multiple libraries
+6. dynamically typed 
+7. cross platform
+8. large community
+
+===========================================================================================================
+ways to write the program 
+1. script mode => write the complete script of the program and save the file with the extension as .py
+
+write large programs, share it with others, useful for the project and creating applications
+
+2. interactive mode => we can write the python code and get the result instantly for each line, can be implemented using jupyter notebook, with colab  
+ 
+
+
